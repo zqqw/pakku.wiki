@@ -1,4 +1,4 @@
-GNU autools are not used, the Makefile is custom written. Typical commands for building, modifying and rebuilding:
+GNU autools are not used, the Makefile is custom written. Typical commands for building, modifying and rebuilding:<br/>
 `~$ mkdir /tmp/testdir`<br/>
 `~$ cd /tmp/testdir`<br/>
 `/tmp/testdir$ git clone https://aur.archlinux.org/pakku-git.git`<br/>
