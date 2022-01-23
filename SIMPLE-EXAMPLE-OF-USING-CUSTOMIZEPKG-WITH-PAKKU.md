@@ -23,9 +23,10 @@ replace#build#patch -Npwhich.c -i testpatch.patch#  patch -N which.c -i ../testp
 Edit /etc/pakku.conf:
 PreBuildCommand = customizepkg --modify
 
-
+```
 $ pakku -Sn which
 $ which --help
+```
 ...and the last line should now read...
 ```
 Report bugs to <which-bugs@gnu.org>. customizepkg - testing
