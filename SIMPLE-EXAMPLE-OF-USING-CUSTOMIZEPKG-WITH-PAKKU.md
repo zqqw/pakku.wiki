@@ -27,8 +27,9 @@ PreBuildCommand = customizepkg --modify
 $ pakku -Sn which
 $ which --help
 ...and the last line should now read...
+```
 Report bugs to <which-bugs@gnu.org>. customizepkg - testing
-
+```
 
 Nb:
 "which" is a small easily built package with a relatively simple build process - not all packages are this easy to modify!
