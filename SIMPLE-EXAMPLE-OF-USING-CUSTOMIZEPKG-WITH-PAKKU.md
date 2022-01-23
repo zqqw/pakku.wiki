@@ -4,12 +4,12 @@ Versions used for this test: which 2.21-5.1 and customizepkg-git 59.852c335-1
 Create these two files:
 
 1) /etc/customizepkg.d/which:
-
+```
 patch#which.c#testpatch.patch
 replace#build#patch -Npwhich.c -i testpatch.patch#  patch -N which.c -i ../testpatch.patch
-
+```
 2) /etc/customizepkg.d/which.files/testpatch.patch:
-
+```
 --- which.c
 +++ which.c
 @@ -47,7 +47,7 @@
@@ -19,7 +19,7 @@ replace#build#patch -Npwhich.c -i testpatch.patch#  patch -N which.c -i ../testp
 -  fprintf(out, "Report bugs to <which-bugs@gnu.org>.\n");
 +  fprintf(out, "Report bugs to <which-bugs@gnu.org>. customizepkg - testing \n");
  }
-
+```
 Edit /etc/pakku.conf:
 PreBuildCommand = customizepkg --modify
 
