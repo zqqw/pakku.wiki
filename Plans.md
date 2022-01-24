@@ -2,8 +2,6 @@ Various aims and to-do's - if anyone else wants to fix something here, open an i
  
 Pakku only looks at the first instance of IgnorePkg in /etc/pacman.conf, you should be able to have multiple IgnorePkg lines.
 
-make command fails to build pakku, although it builds fine using the PKGBUILD - there's a recent bug on kitsunyan's repo about this and it was mentioned on the AUR comments.
-
 Fix aur comments - Pakku says it is downloading these, but then doesn't. Something in the web-scraping has become outdated due to changes in the AUR I think.
 
 After these are fixed - providing nothing else has failed due to updates elsewhere - Pakku should be returned to fully functional operation and it would be nice to make a stable release which would be worthy of the title once again, for "pakku" in the AUR, rather than just having "pakku-git" working
