@@ -1,6 +1,6 @@
 Various aims and to-do's - if anyone else wants to fix something here, open an issue or something like that to let me know, otherwise I'll be trying to sort them out when I can. Some are probably quite easy, others might take a long while.
  
-Pakku only looks at the first instance of IgnorePkg in /etc/pacman.conf, you should be able to have multiple IgnorePkg lines.
+Pakku doesn't offer to remove build dependencies after a failed build.
 
 Fix aur comments - Pakku says it is downloading these, but then doesn't. Something in the web-scraping has become outdated due to changes in the AUR I think.
 
