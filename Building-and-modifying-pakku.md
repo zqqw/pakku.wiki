@@ -2,7 +2,7 @@ GNU autools are not used, the Makefile is custom written.
 
 ## Installation
 
-Unlike most packages, Pakku is entirely useless without the AUR, pacman and makepkg. So to get a working full installation you need to build the AUR package.
+Unlike most packages, Pakku is entirely useless without the AUR, pacman and makepkg. So to get a working full installation you need to build the AUR package. For trouble shooting or development purposes, use the `pakku-git` package to get the latest changes.
 
 Typical commands for building, modifying and rebuilding:
 
