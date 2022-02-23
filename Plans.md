@@ -6,15 +6,7 @@ Various aims and to-do's - if anyone else wants to fix something here, open an i
 
 * [ ] Pakku doesn't offer to remove build dependencies after a failed build.
 
-* [X] Fix aur comments
-
-After these are fixed, providing nothing else has failed due to updates elsewhere, Pakku should be returned to fully functional operation 
-and it would be nice to make a stable release which would be worthy of the title once again, for "pakku" in the AUR, rather than just having 
-"pakku-git" working
-
 ## Further goals
-
-* [ ] Sometimes after a build fails you need to delete the old build dir (default: `/tmp/pakku-$USER`) manually before you can rebuild.
 
 * [ ] `doas` support - never used this myself but other AUR helpers support it so it must be popular!
 
