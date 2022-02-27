@@ -26,6 +26,20 @@ rm -r src/pakku/src/pakku src/pakku/lib/tools src/nimcache/
 makepkg -ef # force rebuild
 ```
 
+To build at an earlier commit, instead of the command above:
+
+```
+$ makepkg -o
+$ cd src/pakku
+$ git log
+(find desired commit hash)
+$ git checkout <commit hash>
+$ cd ../..
+$ makepkg -e
+```
+
+See the `makepkg` manpage for more options!
+
 ## Local build
 
 For development or trouble shooting, it is possible to build Pakku without installing it.
