@@ -8,7 +8,7 @@ Various aims and to-do's - if anyone else wants to fix something here, open an i
 
 ## Further goals
 
-* [ ] `doas` support - never used this myself but other AUR helpers support it so it must be popular!
+* [X] `doas` support - never used this myself but other AUR helpers support it so it must be popular!
 
 * [ ] Language support: nim is not fully supported by gettext so it may need some manual intervention to extract the
 [translatable strings](https://forum.nim-lang.org/t/8191). There is already some groundwork for translations put in place by kitsunyan, the tr tags for example. I got this to work in my consolelogga app but that was C and built with scons which made it easier - it wasn't that difficult though. 
